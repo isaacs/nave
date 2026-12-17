@@ -1,11 +1,11 @@
 <?xml version="1.0" ?>
 <!DOCTYPE coverage SYSTEM 'http://cobertura.sourceforge.net/xml/coverage-04.dtd'>
-<coverage line-rate="1.000" lines-covered="535" lines-valid="535" branch-rate="1.0" branches-covered="1.0" branches-rate="1.0" complexity="1.0" version="1.9" timestamp="1769188637">
+<coverage line-rate="1.000" lines-covered="564" lines-valid="564" branch-rate="1.0" branches-covered="0" branches-valid="0" complexity="1.0" version="1.9" timestamp="1797525897">
 	<sources>
 		<source>/Users/runner/work/nave/nave/nave.sh/</source>
 	</sources>
 	<packages>
-		<package name="" line-rate="1.000" lines-covered="535" lines-valid="535" branch-rate="1.0" complexity="1.0">
+		<package name="" line-rate="1.000" lines-covered="564" lines-valid="564" branch-rate="1.0" complexity="1.0">
 			<classes>
 				<class name="nave_sh__1" filename="/Users/runner/work/nave/nave/nave.sh" branch-rate="1.0" complexity="1.0" line-rate="1.000">
 					<lines>
@@ -540,10 +540,39 @@
 						<line number="1086" hits="1"/>
 						<line number="1090" hits="1"/>
 						<line number="1094" hits="1"/>
-						<line number="1098" hits="1"/>
-						<line number="1225" hits="1"/>
-						<line number="1226" hits="1"/>
-						<line number="1228" hits="1"/>
+						<line number="1100" hits="1"/>
+						<line number="1101" hits="1"/>
+						<line number="1102" hits="1"/>
+						<line number="1103" hits="1"/>
+						<line number="1104" hits="1"/>
+						<line number="1105" hits="1"/>
+						<line number="1107" hits="1"/>
+						<line number="1110" hits="1"/>
+						<line number="1111" hits="1"/>
+						<line number="1115" hits="1"/>
+						<line number="1116" hits="1"/>
+						<line number="1118" hits="1"/>
+						<line number="1119" hits="1"/>
+						<line number="1120" hits="1"/>
+						<line number="1121" hits="1"/>
+						<line number="1122" hits="1"/>
+						<line number="1124" hits="1"/>
+						<line number="1126" hits="1"/>
+						<line number="1127" hits="1"/>
+						<line number="1128" hits="1"/>
+						<line number="1129" hits="1"/>
+						<line number="1132" hits="1"/>
+						<line number="1133" hits="1"/>
+						<line number="1134" hits="1"/>
+						<line number="1135" hits="1"/>
+						<line number="1136" hits="1"/>
+						<line number="1137" hits="1"/>
+						<line number="1138" hits="1"/>
+						<line number="1144" hits="1"/>
+						<line number="1242" hits="1"/>
+						<line number="1376" hits="1"/>
+						<line number="1377" hits="1"/>
+						<line number="1379" hits="1"/>
 					</lines>
 				</class>
 			</classes>

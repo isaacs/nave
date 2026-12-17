@@ -1,12 +1,12 @@
 {
   "files": [
-    {"file": "/Users/runner/work/nave/nave/nave.sh", "percent_covered": "100.00", "covered_lines": "535", "total_lines": "535"}
+    {"file": "/Users/runner/work/nave/nave/nave.sh", "percent_covered": "100.00", "covered_lines": "564", "total_lines": "564"}
   ],
   "percent_covered": "100.00",
-  "covered_lines": 535,
-  "total_lines": 535,
+  "covered_lines": 564,
+  "total_lines": 564,
   "percent_low": 25,
   "percent_high": 75,
   "command": "",
-  "date": "2026-01-23 17:17:17"
+  "date": "2026-12-17 16:44:57"
 }
