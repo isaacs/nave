@@ -35,6 +35,13 @@ COMMANDS
                         An explicit call to 'nave use' or 'nave exit' will
                         tell nave that it should NOT auto.
   get <variable>        Print out various nave config values.
+  skill                 Write the nave agent skill to the project's agent
+                        skill folders, and to the folder of the agent
+                        running the command.
+  skill <agent>         Write the nave agent skill to the project folder
+                        of the named agent: claude, cursor, gemini,
+                        copilot, codex, antigravity, or agents.
+  skill <folder>        Write the nave agent skill to <folder>/nave.
   exit                  Unset all the NAVE environs (use with 'exec')
   exit <cmd>            Run the specified command in a nave-free environment
                         (Note that nave will still set NAVE_EXIT=1 in order to

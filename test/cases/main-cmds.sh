@@ -55,6 +55,9 @@ nave_has () {
 nave_installed () {
   echo "nave_installed $@"
 }
+nave_skill () {
+  echo "nave_skill $@"
+}
 nave_help () {
   echo "nave_help $@"
 }
@@ -78,6 +81,7 @@ latest
 stable
 has
 installed
+skill
 flerb
 )
 

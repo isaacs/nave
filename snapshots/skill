@@ -1,0 +1,41 @@
+STDOUT
+skill_md matches skills/nave/SKILL.md
+ok
+no agent, no skill folders
+$PWD/test/cases/skill/proj/.agents/skills/nave/SKILL.md
+existing skill folders, and claude is running
+$PWD/test/cases/skill/proj/.agents/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.cursor/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.foo/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.claude/skills/nave/SKILL.md
+every agent env at once
+$PWD/test/cases/skill/proj/.agents/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.claude/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.cursor/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.foo/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.gemini/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.github/skills/nave/SKILL.md
+named agents
+$PWD/test/cases/skill/proj/.claude/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.cursor/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.gemini/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.github/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.agents/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.agents/skills/nave/SKILL.md
+$PWD/test/cases/skill/proj/.agents/skills/nave/SKILL.md
+folder
+some/folder/nave/SKILL.md
+SKILL.md
+no .git above cwd
+$NOGIT/.agents/skills/nave/SKILL.md
+files
+proj/.agents/skills/nave/SKILL.md
+proj/.claude/skills/nave/SKILL.md
+proj/.cursor/skills/nave/SKILL.md
+proj/.foo/skills/nave/SKILL.md
+proj/.gemini/skills/nave/SKILL.md
+proj/.github/skills/nave/SKILL.md
+proj/some/folder/nave/SKILL.md
+STDERR
+
+CODE 0

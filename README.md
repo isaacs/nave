@@ -89,6 +89,13 @@ COMMANDS
                         An explicit call to 'nave use' or 'nave exit' will
                         tell nave that it should NOT auto.
   get <variable>        Print out various nave config values.
+  skill                 Write the nave agent skill to the project's agent
+                        skill folders, and to the folder of the agent
+                        running the command.
+  skill <agent>         Write the nave agent skill to the project folder
+                        of the named agent: claude, cursor, gemini,
+                        copilot, codex, antigravity, or agents.
+  skill <folder>        Write the nave agent skill to <folder>/nave.
   exit                  Unset all the NAVE environs (use with 'exec')
   exit <cmd>            Run the specified command in a nave-free environment
                         (Note that nave will still set NAVE_EXIT=1 in order to
@@ -274,6 +281,35 @@ __prompt () {
 PS1="\\$ "
 export PROMPT_COMMAND='__prompt'
 ```
+
+## Agent skill
+
+Nave ships an [agent skill](https://agentskills.io) in
+`skills/nave/SKILL.md`. It tells AI coding agents how to use nave to
+run commands in other Node.js versions.
+
+If you install nave as a dependency with pnpm, pnpm can link the
+skill into your project's agent skill folders. See
+<https://pnpm.io/agent-skills>.
+
+You can also write the skill with nave:
+
+```bash
+# write to the agent skill folders in this project (such as
+# .claude/skills), and to the folder of the agent running nave
+nave skill
+
+# write to the project skill folder of one agent
+nave skill claude
+
+# write to <folder>/nave/SKILL.md
+nave skill ~/.claude/skills
+```
+
+The project is the nearest folder above the current folder that
+contains `.git`, or the current folder if there is none. When no
+project skill folder exists and nave can not tell which agent runs
+it, `nave skill` writes to `.agents/skills`.
 
 ## env vars
 
